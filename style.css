@@ -1,0 +1,106 @@
+body{
+background: rgba(112, 255, 126, 1);
+
+
+}
+
+
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.a{
+ background: rgba(0, 30, 189, 1);
+width: 380px;
+
+padding: 25px 0;
+height: 116px;
+text-align: center;
+margin: 31px auto 0;
+border-radius: 20px;
+}
+
+
+.a > h1{
+
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+color: white;
+}
+
+
+.red,.yellow,.green{
+width: 150px;
+height: 150px;
+background-color: rgb(112, 0, 0);
+border-radius: 150px;
+
+}
+
+
+.svetafor{
+background-color: black;
+width: 351px;
+
+padding: 69px 0;
+margin:17px auto 83px ;
+border-radius: 20px;
+}
+
+.yellow{
+margin: 20px 0;
+color: yellow;
+}
+.red{
+background-color: brown;
+border: 5px solid rgb(3, 246, 3)
+
+
+
+}
+
+
+.yellow{
+background-color: yellow;
+border: 5px solid rgb(3, 246, 3);
+
+
+}
+
+
+.green{
+
+    background: rgb(22, 225, 42);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
